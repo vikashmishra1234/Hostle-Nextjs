@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import AuthProvider from "./context/AuthProvider";
 import Navbar from "./Navbar";
@@ -22,6 +23,7 @@ export default function RootLayout({
         <Navbar/>
         {children}
         </AuthProvider>
+        <SpeedInsights />
         </body>
     </html>
   );
