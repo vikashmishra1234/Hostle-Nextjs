@@ -3,6 +3,7 @@ import "./globals.css";
 
 import AuthProvider from "./context/AuthProvider";
 import Navbar from "./Navbar";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   title: "BSA Hostel",
@@ -22,6 +23,7 @@ export default function RootLayout({
         <Navbar/>
         {children}
         </AuthProvider>
+        <SpeedInsights />
         </body>
     </html>
   );
